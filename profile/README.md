@@ -1,12 +1,22 @@
-## Hi there 👋
+# incredlabs
 
-<!--
+**Rust-native data infrastructure for the AI era.**
 
-**Here are some ideas to get you started:**
+We build high-performance, developer-first data systems — databases and memory engines designed for how modern applications and AI agents actually work. Fast, embeddable, and open.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+[Website](https://www.incredlabs.com) · [Docs](https://docs.incredlabs.com) · [contact@incredlabs.com](mailto:contact@incredlabs.com)
+
+## Projects
+
+| Project | What it is | Links |
+|---------|------------|-------|
+| **ORMDB** | The database that speaks ORM natively — fetch entire object graphs in one round-trip, no N+1 queries, no impedance mismatch. | [Site](https://ormdb.incredlabs.com) · [GitHub](https://github.com/incredlabs/ormdb) · [Docs](https://docs.incredlabs.com/ormdb) |
+| **Liath** | The SQLite for AI agents — programmable memory that agents query with sandboxed Lua. | [Site](https://liath.incredlabs.com) · [GitHub](https://github.com/incredlabs/liath) · [Docs](https://docs.incredlabs.com/liath) |
+
+*More coming soon* — we are building a broader Rust-native data platform for AI. Follow along here or at [incredlabs.com](https://www.incredlabs.com).
+
+## Get in touch
+
+- Website: https://www.incredlabs.com
+- Documentation: https://docs.incredlabs.com
+- Contact: contact@incredlabs.com
