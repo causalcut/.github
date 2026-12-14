@@ -20,6 +20,15 @@ In production behind unlob, Unzoi, CapexSignal and CartIQ.</p>
 
 Agents query constantly, need every answer to carry its sources, and need to know when the data runs out. **incredlabs** builds the data layer for that: object storage as the source of truth, compute that scales to zero, and provenance on every record.
 
+### Products
+
+| product | what it does |
+|---|---|
+| **[unlob](https://www.unlob.com)** | Web search for AI agents. One call returns the independent sources behind an answer, counts copies once, and says plainly when there isn't enough to answer. |
+| **[Unzoi](https://www.unzoi.com)** | A real-time news API with a free tier and no delay. Search global news by keyword or meaning, each story once with who reported it. REST and MCP. |
+| **[CapexSignal](https://www.capexsignal.net)** | Industrial project intelligence you can check. Build and monitor a project pipeline from public sources, with the quote and coverage behind every fact. |
+| **[CartIQ](https://www.cartiq.net)** | Product comparison across electronics, home, fitness, beauty and outdoor gear in 10 regions: prices, specs and ratings side by side. |
+
 ### Open source
 
 | project | what it does |
